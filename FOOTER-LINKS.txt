@@ -1,0 +1,6 @@
+Paste this inside the footer of index.html, contact.html and your other pages
+(for example inside <div class="links"> ... </div>):
+
+<a href="/terms.html">Terms &amp; Conditions</a>
+<a href="/privacy.html">Privacy Policy</a>
+<a href="/refund.html">Refund Policy</a>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refund Policy | Artevo</title>
+<meta name="description" content="Refund Policy for Artevo online courses.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#1A56FF">
+<link rel="stylesheet" href="style.css">
+<style>
+.legal{max-width:780px;margin:0 auto;padding:56px 20px 72px}
+.legal h1{font-size:clamp(30px,5vw,44px);color:var(--navy);margin-bottom:8px}
+.legal .upd{color:var(--muted);font-size:14px;margin-bottom:32px}
+.legal h2{font-size:22px;margin:32px 0 10px;color:var(--navy)}
+.legal p,.legal li{color:#2b3550;margin-bottom:10px}
+.legal ul{padding-left:22px;margin-bottom:10px}
+.legal a{color:var(--blue)}
+.legal .note{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:20px 0}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="/" class="logo">Arte<span>vo</span></a>
+    <nav><a href="/">Home</a><a href="/#courses">Courses</a><a class="btn small" href="/#progress">Enroll</a></nav>
+  </div>
+</header>
+<main class="legal">
+<h1>Refund Policy</h1>
+<p class="upd">Last updated: 3 December 2026</p>
+
+<p>We want you to be happy with your course. This policy explains when you can cancel and get your money back.</p>
+
+<div class="note"><strong>Summary:</strong> you can ask for a full refund within 48 hours of payment, as long as you have not attended a class. If we cancel your batch, you get a full refund.</div>
+
+<h2>1. Refund before the course starts</h2>
+<p>If you cancel within 48 hours of paying and you have not attended any class, you will get a full refund.</p>
+
+<h2>2. After you have attended a class</h2>
+<p>Once you have attended a class or received course materials, the fee is non-refundable, as our trainers have already reserved your seat and prepared your batch.</p>
+
+<h2>3. If we cancel or cannot run your batch</h2>
+<p>If we cancel a batch or are unable to start it, you can choose a full refund or a seat in the next batch.</p>
+
+<h2>4. Missed classes</h2>
+<p>Missing classes does not entitle you to a refund. Contact us on WhatsApp and we will help you catch up.</p>
+
+<h2>5. Duplicate or failed payments</h2>
+<p>If you were charged twice, or your money was deducted but your enrolment was not confirmed, tell us with your payment screenshot or reference number. We will fix it or refund the extra amount in full.</p>
+
+<h2>6. How to request a refund</h2>
+<p>Email us or message us on WhatsApp with your name, phone number, course name and payment reference. We will reply within 2 working days.</p>
+
+<h2>7. How refunds are paid</h2>
+<p>Approved refunds go back to the original payment method within 5 to 7 working days. Your bank may take a little longer to show the amount.</p>
+
+<h2>8. Contact us</h2>
+<p>Email: <a data-email href="#"></a><br>Website: artevomultimedia.co.in</p></main>
+<footer>
+  <div class="wrap foot-in">
+    <div><a href="/" class="logo">Arte<span>vo</span></a><p>Creative skills, taught live.</p></div>
+    <div class="links">
+      <a href="/terms.html">Terms &amp; Conditions</a>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/refund.html">Refund Policy</a>
+      <a data-email href="#"></a>
+    </div>
+  </div>
+  <p class="copy">&copy; <span id="yr"></span> Artevo. All rights reserved.</p>
+</footer>
+<script src="config.js"></script>
+<script>
+document.getElementById("yr").textContent=new Date().getFullYear();
+document.querySelectorAll("[data-email]").forEach(function(e){e.href="mailto:"+ARTEVO.email;e.textContent=ARTEVO.email;});
+</script>
+</body>
+</html>
