@@ -1,0 +1,138 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Artevo Multimedia 1-month live online creative course for just ₹399. Limited seats. Classes in English and Tamil."><title>₹399 One-Month Live Course | Artevo Multimedia</title><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#070817"><link rel="stylesheet" href="styles.css">
+<style>
+.oc-hero{padding:90px 0 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.oc-hero h1{max-width:640px;font-size:clamp(40px,5.2vw,64px)}
+.price-card{padding:30px;border:1px solid rgba(194,103,255,.3);border-radius:24px;background:radial-gradient(circle at 90% 8%,rgba(75,121,255,.22),transparent 38%),linear-gradient(130deg,rgba(99,36,117,.24),rgba(18,23,54,.92));box-shadow:var(--glow)}
+.price-card .tag{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#c7a9ff}
+.price{font:600 64px/1 'Space Grotesk',sans-serif;letter-spacing:-2px;margin:10px 0 2px}
+.price small{font-size:18px;color:var(--muted);letter-spacing:0;font-weight:500}
+.price-card ul{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:9px;color:#d3d4e6;font-size:14px}
+.price-card li:before{content:"✓";color:#e34ad5;margin-right:10px;font-weight:700}
+.price-card .btn{width:100%;justify-content:center;padding:15px 21px;font-size:15px}
+.meter{margin-top:22px}
+.meter-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:13px;color:#c9c8dc}
+.meter-top strong{font:600 34px 'Space Grotesk';color:#fff;letter-spacing:-1px}
+.bar{height:12px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden;margin:10px 0 8px}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--pink),#785cff 65%,var(--blue));box-shadow:0 0 18px rgba(174,72,255,.5);transition:width 1.4s ease}
+.left{font-size:13px;color:#ffb3f3}
+.subjects{grid-template-columns:repeat(4,1fr)}
+.subjects .card{min-height:0;padding:20px}
+.subjects h3{font-size:18px;margin:12px 0 4px}
+.subjects p{font-size:12.5px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.step{padding:24px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.03)}
+.step b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--blue));font-family:'Space Grotesk';margin-bottom:12px}
+.step h3{font-size:19px;margin:6px 0}
+.step p{font-size:13px;color:#a8abc3;margin:0}
+.faq{max-width:760px}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font:600 18px 'Space Grotesk';list-style:none;display:flex;justify-content:space-between}
+.faq summary:after{content:"+";color:#c7a9ff;font-size:22px;line-height:1}
+.faq details[open] summary:after{content:"–"}
+.faq p{color:#a8abc3;margin:10px 0 0;font-size:14.5px}
+.fine{font-size:12px;color:#8f92ad;margin-top:14px}
+@media(max-width:900px){.oc-hero{grid-template-columns:1fr;padding-top:60px}.subjects{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.subjects,.steps{grid-template-columns:1fr}.price{font-size:54px}}
+</style></head><body>
+<header class="wrap"><nav class="nav">
+<a class="brand" href="index.html"><img src="assets/artevo-logo.webp" alt="Artevo Multimedia logo"></a>
+<div class="navlinks"><a href="index.html">Home</a><a href="about.html">About</a><a href="courses.html">Courses</a><a href="student-works.html">Student Works</a><a href="facilities.html">Facilities</a><a href="contact.html">Contact</a></div>
+<a class="nav-cta" href="contact.html">Contact <span>↗</span></a><button class="menu" aria-label="Open menu">☰</button>
+</nav></header>
+
+<main>
+<section class="wrap oc-hero">
+  <div>
+    <span class="eyebrow"><i class="dot"></i> Live online course · English &amp; Tamil</span>
+    <h1>Learn a creative skill in <span class="gradient">one month</span></h1>
+    <p class="lead">Join live classes with working trainers, practise with assignments, and finish with work you can show. Just ₹399 for the full month.</p>
+
+    <div class="meter" id="seats">
+      <div class="meter-top"><span><strong id="reg-n">0</strong> students registered so far</span><span id="seat-total"></span></div>
+      <div class="bar"><i id="bar-fill"></i></div>
+      <div class="left" id="seat-left">Limited seats only</div>
+    </div>
+  </div>
+
+  <aside class="price-card">
+    <span class="tag">1-month live course</span>
+    <div class="price">₹399 <small>/ 1 month</small></div>
+    <ul>
+      <li>Live classes Monday to Friday, 9 to 10 PM</li>
+      <li>Classes in English and Tamil</li>
+      <li>Practice assignments with trainer feedback</li>
+      <li>Learn from your phone or laptop</li>
+      <li>Limited seats per batch</li>
+    </ul>
+    <a class="btn" id="enroll-main" href="#" target="_blank" rel="noreferrer">Reserve my seat ↗</a>
+    <p class="fine">After you tap, we confirm your seat and share the payment link on WhatsApp.</p>
+  </aside>
+</section>
+
+<section class="section wrap">
+  <div class="section-head"><span class="eyebrow">Choose your subject</span><h2>Pick what you want to <span class="gradient">learn</span></h2><p>Tell us your subject when you register. Same ₹399 for the month.</p></div>
+  <div class="grid subjects">
+    <article class="card"><div class="card-icon">▧</div><h3>Graphic Design</h3><p>Posters, logos and social media creatives.</p></article>
+    <article class="card"><div class="card-icon">✎</div><h3>Art &amp; Illustration</h3><p>Drawing basics to digital art.</p></article>
+    <article class="card"><div class="card-icon">▶</div><h3>Video Editing</h3><p>Reels, YouTube videos and short films.</p></article>
+    <article class="card"><div class="card-icon">◈</div><h3>3D Animation</h3><p>Modeling and animation in Blender.</p></article>
+    <article class="card"><div class="card-icon">✦</div><h3>VFX</h3><p>Compositing, motion graphics and effects.</p></article>
+    <article class="card"><div class="card-icon">⌘</div><h3>Digital Marketing</h3><p>Grow brands and businesses online.</p></article>
+    <article class="card"><div class="card-icon">↗</div><h3>Trading Basics</h3><p>Market education only. No income promises.</p></article>
+    <article class="card"><div class="card-icon">✧</div><h3>Film Making</h3><p>From story idea to finished short film.</p></article>
+  </div>
+</section>
+
+<section class="section wrap">
+  <div class="section-head"><span class="eyebrow">How it works</span><h2>Start in <span class="gradient">four steps</span></h2></div>
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Reserve</h3><p>Tap the button and message us your name and subject.</p></div>
+    <div class="step"><b>2</b><h3>Pay ₹399</h3><p>We send a secure payment link to confirm your seat.</p></div>
+    <div class="step"><b>3</b><h3>Join live</h3><p>Attend the live class Monday to Friday, 9 to 10 PM.</p></div>
+    <div class="step"><b>4</b><h3>Create</h3><p>Finish assignments and build work for your portfolio.</p></div>
+  </div>
+</section>
+
+<section class="section wrap faq">
+  <div class="section-head"><span class="eyebrow">Questions</span><h2>Good to <span class="gradient">know</span></h2></div>
+  <details><summary>Do I need any experience?</summary><p>No. The course starts from the basics.</p></details>
+  <details><summary>Which language are the classes in?</summary><p>English and Tamil.</p></details>
+  <details><summary>What do I need to attend?</summary><p>A phone or laptop and internet. A laptop is better for 3D animation and VFX.</p></details>
+  <details><summary>Can I get a refund?</summary><p>Please read our <a href="refund.html" style="color:#c7a9ff">Refund Policy</a> for the exact rules.</p></details>
+  <details><summary>Does the course guarantee a job or income?</summary><p>No. We teach skills and give you projects to practise. Results depend on your own effort. The trading subject is education only and not investment advice.</p></details>
+</section>
+
+<section class="section wrap"><div class="banner"><div><span class="eyebrow">Limited seats</span><h2>Reserve your <span class="gradient">seat today</span></h2><p class="muted">Batches are kept small so every student gets attention.</p></div><a class="btn" id="enroll-bottom" href="#" target="_blank" rel="noreferrer">Reserve my seat ↗</a></div></section>
+</main>
+
+<footer><div class="wrap footer-row"><div><strong style="color:#fff;font:600 20px 'Space Grotesk'">ARTEVO MULTIMEDIA</strong><div>Creative skills. Future possibilities.</div></div><div class="footer-links"><a href="courses.html">Courses</a><a href="student-works.html">Student Works</a><a href="contact.html">Contact</a><a href="terms.html">Terms &amp; Conditions</a><a href="privacy.html">Privacy Policy</a><a href="refund.html">Refund Policy</a><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram</a></div><div>© <span data-year></span> Artevo Multimedia</div></div></footer>
+<a class="whatsapp" id="wa-float" href="#" target="_blank" rel="noreferrer">WhatsApp ↗</a>
+
+<script>
+/* ===== EDIT THESE ===== */
+var REGISTERED = 27;       // students registered so far. Keep this number TRUE and update it as students join.
+var TOTAL_SEATS = 50;      // seats in this batch. Change to your real limit.
+var WHATSAPP = "916379870377";
+var PAY_LINK = "";         // Optional: paste a Razorpay payment link here. If empty, the button opens WhatsApp.
+/* ====================== */
+(function(){
+  var msg = encodeURIComponent("Hello Artevo, I want to reserve a seat in the ₹399 one-month live course. My name is ");
+  var wa = "https://wa.me/" + WHATSAPP + "?text=" + msg;
+  var link = PAY_LINK || wa;
+  ["enroll-main","enroll-bottom"].forEach(function(id){document.getElementById(id).href = link;});
+  document.getElementById("wa-float").href = wa;
+
+  var left = Math.max(0, TOTAL_SEATS - REGISTERED);
+  document.getElementById("seat-total").textContent = "Batch limit: " + TOTAL_SEATS + " seats";
+  document.getElementById("seat-left").textContent = left > 0
+    ? "Only " + left + " seats left in this batch"
+    : "This batch is full. Message us to join the waiting list.";
+
+  var el = document.getElementById("reg-n"), n = 0, step = Math.max(1, Math.round(REGISTERED / 30));
+  var t = setInterval(function(){ n = Math.min(REGISTERED, n + step); el.textContent = n; if (n >= REGISTERED) clearInterval(t); }, 35);
+  var pct = Math.min(100, Math.round(REGISTERED / TOTAL_SEATS * 100));
+  setTimeout(function(){ document.getElementById("bar-fill").style.width = Math.max(pct, 3) + "%"; }, 200);
+})();
+</script>
+<script src="script.js"></script>
+</body></html>
