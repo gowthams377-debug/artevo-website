@@ -1,9 +1,85 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Artevo Multimedia, Coimbatore – learn animation, VFX, design, AI, filmmaking and digital creativity."><title>Student Works | Artevo Multimedia</title><link rel="stylesheet" href="styles.css"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Student works from Artevo Multimedia, Coimbatore. 3D, design and branding projects by students of our Master Multimedia Application Course."><title>Student Works | Artevo Multimedia, Coimbatore</title><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#070817"><link rel="stylesheet" href="styles.css">
+<style>
+.students{display:grid;gap:26px}
+.student{display:grid;grid-template-columns:1.3fr .7fr;gap:26px;align-items:start;padding:22px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,rgba(24,25,55,.7),rgba(11,14,34,.7));transition:.25s}
+.student:hover{border-color:rgba(204,92,255,.45);box-shadow:var(--glow)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
+.gcol{display:flex;flex-direction:column;gap:10px}
+.shot{display:block;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0d1025;cursor:zoom-in;line-height:0}
+.shot img{width:100%;height:auto;display:block;transition:transform .35s}
+.shot:hover img{transform:scale(1.04)}
+.s-info{display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:6px 4px;position:sticky;top:96px;min-height:220px}
+.num{font:600 14px 'Space Grotesk';letter-spacing:3px;color:#d85adf}
+.s-info h3{font-size:clamp(28px,3.4vw,40px);margin:8px 0 6px}
+.course{color:var(--muted);font-size:14px;margin:0}
+.s-info .btn{align-self:flex-start}
+.credit{font-size:12px;color:#8f92ad;max-width:760px;margin:26px auto 0;text-align:center}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(5,6,16,.94);display:none;align-items:center;justify-content:center;padding:24px}
+.lb.open{display:flex}
+.lb img{max-width:min(1200px,100%);max-height:88vh;border-radius:14px;box-shadow:0 20px 80px #000}
+.lb button{position:absolute;background:rgba(255,255,255,.08);border:1px solid var(--line);color:#fff;border-radius:99px;width:46px;height:46px;font-size:20px;cursor:pointer}
+.lb .x{top:18px;right:22px}.lb .pv{left:18px;top:50%}.lb .nx{right:18px;top:50%}
+@media(max-width:900px){.student{grid-template-columns:1fr}.s-info{position:static;min-height:0}}
+</style></head><body>
 <header class="wrap"><nav class="nav">
 <a class="brand" href="index.html"><img src="assets/artevo-logo.webp" alt="Artevo Multimedia logo"></a>
 <div class="navlinks"><a class="" href="index.html">Home</a><a class="" href="about.html">About</a><a class="" href="courses.html">Courses</a><a class="active" href="student-works.html">Student Works</a><a class="" href="facilities.html">Facilities</a><a class="" href="contact.html">Contact</a></div>
 <a class="nav-cta" href="contact.html">Contact <span>↗</span></a><button class="menu" aria-label="Open menu">☰</button>
 </nav></header>
-<main><section class="wrap page-hero"><span class="eyebrow">Creative showcase</span><h1>Ideas Become <span class="gradient">Creations</span></h1><p>A space to feature student projects, showreels and experiments. Portfolio examples will be added as Artevo supplies approved work.</p></section><section class="wrap section"><div class="grid"><article class="card"><div class="card-icon">◈</div><h3>3D & Animation</h3><p>Character design, modelling, lighting and animation projects.</p></article><article class="card"><div class="card-icon">✦</div><h3>Design & Branding</h3><p>Visual identities, campaign artwork and design explorations.</p></article><article class="card"><div class="card-icon">▶</div><h3>Film & Editing</h3><p>Short films, edits, motion pieces and storytelling projects.</p></article></div><p class="notice">Portfolio gallery placeholder: upload approved student work before launch.</p></section></main>
-<footer><div class="wrap footer-row"><div><strong style="color:#fff;font:600 20px 'Space Grotesk'">ARTEVO MULTIMEDIA</strong><div>Creative skills. Future possibilities.</div></div><div class="footer-links"><a href="courses.html">Courses</a><a href="student-works.html">Student Works</a><a href="contact.html">Contact</a><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram</a></div><div>© <span data-year></span> Artevo Multimedia</div></div></footer><a class="whatsapp" href="https://wa.me/916379870377?text=Hello%20Artevo%2C%20I%20want%20course%20details" target="_blank" rel="noreferrer">WhatsApp ↗</a><script src="script.js"></script>
+<main>
+<section class="wrap page-hero"><span class="eyebrow">Creative showcase</span><h1>Ideas Become <span class="gradient">Creations</span></h1><p>Work and portfolios from students of our Master Multimedia Application Course. Tap any image to view it larger, or open the full portfolio.</p></section>
+<section class="wrap section" style="padding-top:20px"><div class="students">
+<article class="student" id="bhooshan">
+<div class="gallery"><div class="gcol"><button class="shot" type="button" aria-label="View Bhooshan work 1 larger"><img src="assets/students/bhooshan-1.jpg" alt="Bhooshan - student work 1" width="1400" height="660" loading="lazy" decoding="async"></button><button class="shot" type="button" aria-label="View Bhooshan work 3 larger"><img src="assets/students/bhooshan-3.jpg" alt="Bhooshan - student work 3" width="1400" height="689" loading="lazy" decoding="async"></button></div><div class="gcol"><button class="shot" type="button" aria-label="View Bhooshan work 2 larger"><img src="assets/students/bhooshan-2.jpg" alt="Bhooshan - student work 2" width="1400" height="688" loading="lazy" decoding="async"></button><button class="shot" type="button" aria-label="View Bhooshan work 4 larger"><img src="assets/students/bhooshan-4.jpg" alt="Bhooshan - student work 4" width="873" height="622" loading="lazy" decoding="async"></button></div></div>
+<div class="s-info"><div><span class="num">01</span><h3>Bhooshan</h3><p class="course">Master Multimedia Application Course</p></div>
+<a class="btn" href="https://www.behance.net/dkbdrawings" target="_blank" rel="noopener noreferrer">View Behance ↗</a></div>
+</article>
+<article class="student" id="pravin">
+<div class="gallery"><div class="gcol"><button class="shot" type="button" aria-label="View Pravin work 1 larger"><img src="assets/students/pravin-1.jpg" alt="Pravin - student work 1" width="1400" height="788" loading="lazy" decoding="async"></button><button class="shot" type="button" aria-label="View Pravin work 3 larger"><img src="assets/students/pravin-3.jpg" alt="Pravin - student work 3" width="1400" height="788" loading="lazy" decoding="async"></button></div><div class="gcol"><button class="shot" type="button" aria-label="View Pravin work 2 larger"><img src="assets/students/pravin-2.jpg" alt="Pravin - student work 2" width="1400" height="788" loading="lazy" decoding="async"></button><button class="shot" type="button" aria-label="View Pravin work 4 larger"><img src="assets/students/pravin-4.jpg" alt="Pravin - student work 4" width="1400" height="788" loading="lazy" decoding="async"></button></div></div>
+<div class="s-info"><div><span class="num">02</span><h3>Pravin</h3><p class="course">Master Multimedia Application Course</p></div>
+<a class="btn" href="https://www.artstation.com/pravinarivalagan" target="_blank" rel="noopener noreferrer">View ArtStation ↗</a></div>
+</article>
+<article class="student" id="erai-anbu">
+<div class="gallery"><div class="gcol"><button class="shot" type="button" aria-label="View Erai Anbu work 1 larger"><img src="assets/students/erai-anbu-1.jpg" alt="Erai Anbu - student work 1" width="1400" height="788" loading="lazy" decoding="async"></button><button class="shot" type="button" aria-label="View Erai Anbu work 3 larger"><img src="assets/students/erai-anbu-3.jpg" alt="Erai Anbu - student work 3" width="1023" height="1400" loading="lazy" decoding="async"></button></div><div class="gcol"><button class="shot" type="button" aria-label="View Erai Anbu work 2 larger"><img src="assets/students/erai-anbu-2.jpg" alt="Erai Anbu - student work 2" width="1400" height="788" loading="lazy" decoding="async"></button><button class="shot" type="button" aria-label="View Erai Anbu work 4 larger"><img src="assets/students/erai-anbu-4.jpg" alt="Erai Anbu - student work 4" width="1023" height="1400" loading="lazy" decoding="async"></button></div></div>
+<div class="s-info"><div><span class="num">03</span><h3>Erai Anbu</h3><p class="course">Master Multimedia Application Course</p></div>
+<a class="btn" href="https://erhaianbu.artstation.com/" target="_blank" rel="noopener noreferrer">View ArtStation ↗</a></div>
+</article>
+<article class="student" id="mukhil">
+<div class="gallery"><div class="gcol"><button class="shot" type="button" aria-label="View Mukhil work 1 larger"><img src="assets/students/mukhil-1.jpg" alt="Mukhil - student work 1" width="1024" height="791" loading="lazy" decoding="async"></button><button class="shot" type="button" aria-label="View Mukhil work 3 larger"><img src="assets/students/mukhil-3.jpg" alt="Mukhil - student work 3" width="724" height="1024" loading="lazy" decoding="async"></button></div><div class="gcol"><button class="shot" type="button" aria-label="View Mukhil work 2 larger"><img src="assets/students/mukhil-2.jpg" alt="Mukhil - student work 2" width="724" height="1024" loading="lazy" decoding="async"></button><button class="shot" type="button" aria-label="View Mukhil work 4 larger"><img src="assets/students/mukhil-4.jpg" alt="Mukhil - student work 4" width="724" height="1024" loading="lazy" decoding="async"></button></div></div>
+<div class="s-info"><div><span class="num">04</span><h3>Mukhil</h3><p class="course">Master Multimedia Application Course</p></div>
+<a class="btn" href="https://mukiljim.framer.website/" target="_blank" rel="noopener noreferrer">View Portfolio ↗</a></div>
+</article>
+<article class="student" id="indher">
+<div class="gallery"><div class="gcol"><button class="shot" type="button" aria-label="View Indher work 1 larger"><img src="assets/students/indher-1.jpg" alt="Indher - student work 1" width="1053" height="663" loading="lazy" decoding="async"></button><button class="shot" type="button" aria-label="View Indher work 3 larger"><img src="assets/students/indher-3.jpg" alt="Indher - student work 3" width="873" height="584" loading="lazy" decoding="async"></button></div><div class="gcol"><button class="shot" type="button" aria-label="View Indher work 2 larger"><img src="assets/students/indher-2.jpg" alt="Indher - student work 2" width="835" height="468" loading="lazy" decoding="async"></button><button class="shot" type="button" aria-label="View Indher work 4 larger"><img src="assets/students/indher-4.jpg" alt="Indher - student work 4" width="869" height="570" loading="lazy" decoding="async"></button></div></div>
+<div class="s-info"><div><span class="num">05</span><h3>Indher</h3><p class="course">Master Multimedia Application Course</p></div>
+<a class="btn" href="https://www.behance.net/indherrx" target="_blank" rel="noopener noreferrer">View Behance ↗</a></div>
+</article>
+</div>
+<p class="credit">Some pieces are fan art or concept designs made as learning projects. All characters, logos and brand names belong to their respective owners. All artwork is © the students who created it.</p>
+<div class="banner" style="margin-top:44px"><div><span class="eyebrow">Your turn</span><h2>Build your own <span class="gradient">portfolio</span></h2><p class="muted">Join Artevo Multimedia and create work you are proud to show.</p></div><a class="btn" href="index.html#live-course">See the ₹399 live course ↗</a></div>
+</section>
+</main>
+<div class="lb" id="lb" role="dialog" aria-label="Image viewer"><button class="x" type="button" id="lb-x" aria-label="Close">✕</button><button class="pv" type="button" id="lb-p" aria-label="Previous">‹</button><img id="lb-img" alt=""><button class="nx" type="button" id="lb-n" aria-label="Next">›</button></div>
+<footer><div class="wrap footer-row"><div><strong style="color:#fff;font:600 20px 'Space Grotesk'">ARTEVO MULTIMEDIA</strong><div>Creative skills. Future possibilities.</div></div><div class="footer-links"><a href="courses.html">Courses</a><a href="student-works.html">Student Works</a><a href="contact.html">Contact</a><a href="terms.html">Terms &amp; Conditions</a><a href="privacy.html">Privacy Policy</a><a href="refund.html">Refund Policy</a><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram</a></div><div>© <span data-year></span> Artevo Multimedia</div></div></footer><a class="whatsapp" href="https://wa.me/916379870377?text=Hello%20Artevo%2C%20I%20want%20course%20details" target="_blank" rel="noreferrer">WhatsApp ↗</a>
+<script>
+(function(){
+  var lb=document.getElementById("lb"),im=document.getElementById("lb-img"),set=[],idx=0;
+  function show(){var a=set[idx];im.src=a.src;im.alt=a.alt;}
+  function open(card,btn){set=[].slice.call(card.querySelectorAll(".shot img"));
+    var order=[].slice.call(card.querySelectorAll(".shot img")); /* DOM order: col A (1,3) then col B (2,4) */
+    set=[0,2,1,3].map(function(k){return order[k];}).filter(Boolean);
+    idx=set.indexOf(btn.querySelector("img"));show();lb.classList.add("open");}
+  function step(d){idx=(idx+d+set.length)%set.length;show();}
+  document.querySelectorAll(".student").forEach(function(card){
+    card.querySelectorAll(".shot").forEach(function(b){b.addEventListener("click",function(){open(card,b);});});
+  });
+  function close(){lb.classList.remove("open");}
+  document.getElementById("lb-x").onclick=close;
+  document.getElementById("lb-p").onclick=function(e){e.stopPropagation();step(-1);};
+  document.getElementById("lb-n").onclick=function(e){e.stopPropagation();step(1);};
+  lb.addEventListener("click",function(e){if(e.target===lb)close();});
+  document.addEventListener("keydown",function(e){if(!lb.classList.contains("open"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1);});
+})();
+</script>
+<script src="script.js"></script>
 </body></html>
