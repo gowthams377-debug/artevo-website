@@ -18,14 +18,18 @@
 @media(max-width:900px){.oc{grid-template-columns:1fr}}
 @media(max-width:520px){.price{font-size:54px}}
 .hero-photo{position:relative;z-index:1;width:100%;max-width:580px;height:auto;border-radius:26px;box-shadow:0 0 60px rgba(174,72,255,.28);-webkit-mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 62%,transparent 100%);box-shadow:none}
+.hero-bg{position:absolute;top:0;left:0;right:0;height:860px;z-index:-1;pointer-events:none;background:url(assets/hero-vr.webp) right -140px center/auto 100% no-repeat;opacity:.85;-webkit-mask-image:linear-gradient(90deg,transparent 18%,rgba(0,0,0,.55) 48%,#000 74%),linear-gradient(180deg,#000 62%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 18%,rgba(0,0,0,.55) 48%,#000 74%),linear-gradient(180deg,#000 62%,transparent 100%);mask-composite:intersect}
+.hero{grid-template-columns:1fr}
+@media(max-width:800px){.hero-bg{height:640px;background-position:center top;background-size:auto 640px;opacity:.38;-webkit-mask-image:linear-gradient(180deg,#000 35%,transparent 100%);mask-image:linear-gradient(180deg,#000 35%,transparent 100%)}}
 </style></head><body>
 <header class="wrap"><nav class="nav">
 <a class="brand" href="index.html"><img src="assets/artevo-logo.webp" alt="Artevo Multimedia logo"></a>
 <div class="navlinks"><a class="active" href="index.html">Home</a><a class="" href="about.html">About</a><a class="" href="courses.html">Courses</a><a class="" href="student-works.html">Student Works</a><a class="" href="facilities.html">Facilities</a><a class="" href="contact.html">Contact</a></div>
 <a class="nav-cta" href="contact.html">Contact <span>↗</span></a><button class="menu" aria-label="Open menu">☰</button>
 </nav></header>
+<div class="hero-bg" aria-hidden="true"></div>
 
-<main><section class="wrap hero"><div class="hero-copy"><span class="eyebrow"><i class="dot"></i> Creative education · Coimbatore</span><h1>Turn Your <span class="gradient">Creative Vision</span> Into Reality</h1><p class="lead">Learn the skills behind animation, design, visual effects, AI and digital media. Imagine more. Create boldly. Build your future.</p><div class="actions"><a class="btn" href="courses.html">Explore Courses <span>→</span></a><a class="btn secondary" href="contact.html">Get Started ↗</a></div><div class="stats"><div class="stat"><strong>09</strong><span>CREATIVE DOMAINS</span></div><div class="stat"><strong>2022</strong><span>ESTABLISHED</span></div><div class="stat"><strong>∞</strong><span>WAYS TO CREATE</span></div></div></div><div class="hero-art"><div class="orb"></div><img class="hero-photo" src="assets/hero-vr.webp" width="740" height="494" alt="Student wearing a VR headset interacting with a glowing futuristic interface" fetchpriority="high" decoding="async"></div></section>
+<main><section class="wrap hero"><div class="hero-copy"><span class="eyebrow"><i class="dot"></i> Creative education · Coimbatore</span><h1>Turn Your <span class="gradient">Creative Vision</span> Into Reality</h1><p class="lead">Learn the skills behind animation, design, visual effects, AI and digital media. Imagine more. Create boldly. Build your future.</p><div class="actions"><a class="btn" href="courses.html">Explore Courses <span>→</span></a><a class="btn secondary" href="contact.html">Get Started ↗</a></div><div class="stats"><div class="stat"><strong>09</strong><span>CREATIVE DOMAINS</span></div><div class="stat"><strong>2022</strong><span>ESTABLISHED</span></div><div class="stat"><strong>∞</strong><span>WAYS TO CREATE</span></div></div></div></section>
 <section class="section wrap" id="live-course"><div class="oc">
 <div><span class="eyebrow"><i class="dot"></i> Live online course · English &amp; Tamil</span>
 <h2>Learn a creative skill in <span class="gradient">one month</span> for just ₹399</h2>
