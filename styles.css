@@ -38,3 +38,11 @@ footer{border-top:1px solid var(--line);padding:38px 0 28px;margin-top:60px;colo
 .notice{font-size:12px;color:#9ea2bb}.whatsapp{position:fixed;right:22px;bottom:22px;z-index:30;padding:13px 18px;border-radius:99px;background:#1bba73;color:#fff;font-weight:700;font-size:13px;box-shadow:0 8px 30px #0008}
 @media(max-width:800px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;padding:18px;background:#101329;border:1px solid var(--line);border-radius:15px;flex-direction:column;gap:15px}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{grid-template-columns:1fr;padding-top:65px;min-height:auto}.hero-art{height:350px;grid-row:1}.hero-copy{grid-row:2}.stats{gap:25px}.grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr;gap:25px}.banner{padding:28px;display:block}.banner .btn{margin-top:15px}.footer-row{align-items:flex-start;flex-direction:column}}
 @media(max-width:520px){.wrap{width:min(100% - 30px,1120px)}.nav{padding:0 14px}.brand img{width:110px}.hero{padding-top:35px}.hero-art{height:300px;transform:scale(.82);margin:-20px 0}.grid{grid-template-columns:1fr}.stats{gap:18px}.stat strong{font-size:22px}.section{padding:60px 0}.page-hero{padding:65px 0 35px}}
+html,body{max-width:100%;overflow-x:hidden}
+img,video{max-width:100%;height:auto}
+@media (max-width:768px){
+  .wrap{padding-left:16px;padding-right:16px}
+  .hero,.grid,.cards{grid-template-columns:1fr !important}
+  .nav{flex-wrap:wrap}
+  h1{font-size:clamp(28px,8vw,40px)}
+}
